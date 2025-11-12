@@ -10,6 +10,7 @@ __pycache__/
 .Python
 experiment/
 model/
+model_sft/
 build/
 develop-eggs/
 dist/
